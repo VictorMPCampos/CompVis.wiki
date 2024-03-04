@@ -1,0 +1,1 @@
+Na minha visão, Computação Visual é a área da computação que permite que o computador tenha e processem elementos visuais, como por exemplo, imagens, vídeos, renderizações 3D.
